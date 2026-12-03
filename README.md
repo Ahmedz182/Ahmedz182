@@ -195,7 +195,7 @@ const ahmed = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/Ahmedz182/Ahmedz182/pull/1) in [Ahmedz182/Ahmedz182](https://github.com/Ahmedz182/Ahmedz182)
+1. 🚀 Published release [v1.0.5](https://github.com/Ahmedz182/PDF-Flip-Book/releases/tag/v1.0.5) in [Ahmedz182/PDF-Flip-Book](https://github.com/Ahmedz182/PDF-Flip-Book)
 2. 🎉 Merged PR [#1](https://github.com/Ahmedz182/developer-footprint/pull/1) in [Ahmedz182/developer-footprint](https://github.com/Ahmedz182/developer-footprint)
 <!--END_SECTION:activity-->
 
