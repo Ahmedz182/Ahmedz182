@@ -196,8 +196,8 @@ const ahmed = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/Ahmedz182/Data-scrape-and-validate-/pull/1) in [Ahmedz182/Data-scrape-and-validate-](https://github.com/Ahmedz182/Data-scrape-and-validate-)
-2. 🎉 Merged PR [#1](https://github.com/Ahmedz182/developer-footprint/pull/1) in [Ahmedz182/developer-footprint](https://github.com/Ahmedz182/developer-footprint)
+1. ❌ Closed PR [#1](https://github.com/Ahmedz182/Data-scrape-and-validate-/pull/1) in [Ahmedz182/Data-scrape-and-validate-](https://github.com/Ahmedz182/Data-scrape-and-validate-)
+2. 🗣 Commented on [#1](https://github.com/Ahmedz182/Data-scrape-and-validate-/pull/1#issuecomment-7973878966) in [Ahmedz182/Data-scrape-and-validate-](https://github.com/Ahmedz182/Data-scrape-and-validate-)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
